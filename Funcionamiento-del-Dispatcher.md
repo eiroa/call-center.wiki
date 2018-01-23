@@ -9,7 +9,7 @@ Si no existen empleados disponibles pero el dispatcher aún puede procesar llama
 Si el dispatcher ya llegó a su máxima capacidad de llamadas procesables, entonces la llamada es rechazada y agregada a la lista de llamadas rechazadas.
 
 
-##Finalización de llamada
+## Finalización de llamada
 Cuando el tiempo de la llamada concluye, esta, la cual conoce al empleado que le corresponde, le comunica que que terminó. Luego, el empleado comunica al dispatcher que la llamada finalizó. Finalmente el dispatcher efectivamente remueve a la llamada del mapa de llamadas en progreso, le comunica al empleado que ya puede habilitarse para recibir otra llamada e inmediatamente el dispatcher intenta obtener una llamada de la lista de espera, si existen, para asignarla a algún empleado. De esta manera asegurándose que siempre que se finaliza una llamada se intenta levantar una llamada en espera
 
 
