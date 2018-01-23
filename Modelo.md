@@ -1,7 +1,7 @@
 El Modelo planteado es el siguiente:
 
 ## Clase Call
-Implementa la interfaz Runnable. Debido a su naturaleza se modela como un Thread en cuya ejecución se efectuará la comunicación.
+Implementa la interfaz Runnable. Debido a su naturaleza se modela como un Thread en cuya ejecución se efectuará la comunicación. Debido a que la ejecución real de una llamada implicaría una conexión activa la cual se cortaría en cierto punto, para modelar simplemente ese tiempo, se plante un tiempo de sleep el cual puede ser entre 5 y 10 segundo, tal número se obtiene mediante el método nextInt de la clase Random de java.
 
 
 ## Clase Employee
@@ -31,3 +31,5 @@ LLamadas finalizadas, llamadas en espera, llamadas en progreso(modeladas con la 
 Adicionalmente se modelan dos Excepciones propias del modelo para representar, en orden, máximo de llamadas concurrentes procesadas sobrepasado y la inexistencia de empleados disponibles; siendo las clases MaxConcurrentActiveCallsCapacityException y NoAvailableOperatorsException  respectivamente.
 
 
+## Clase App (Main)
+Permite ejecutar un escenario de prueba con el dispatcher, múltiples llamadas y empleados.  El código contiene systems out solamente a título informativo para facilitar la visualización del funcionamiento del dispatcher.
