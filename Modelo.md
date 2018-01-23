@@ -28,7 +28,8 @@ Posee registro de todas las llamadas, a saber:
 LLamadas finalizadas, llamadas en espera, llamadas en progreso(modeladas con la clase "Future"), y llamadas canceladas, las cuales corresponden a llamadas que no se pudieron procesar.
 
 
-Adicionalmente se modelan dos Excepciones propias del modelo para representar, en orden, máximo de llamadas concurrentes procesadas sobrepasado y la inexistencia de empleados disponibles; siendo las clases MaxConcurrentActiveCallsCapacityException y NoAvailableOperatorsException  respectivamente.
+## Excepciones
+Adicionalmente se modelan dos Excepciones propias del modelo para representar, en orden, máximo de llamadas concurrentes procesadas sobrepasado y la inexistencia de empleados disponibles; siendo las clases **MaxConcurrentActiveCallsCapacityException** y **NoAvailableOperatorsException**  respectivamente.
 
 
 ## Clase App (Main)
