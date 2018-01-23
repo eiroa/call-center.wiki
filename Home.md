@@ -1,1 +1,1 @@
-Welcome to the call-center wiki!
+En la siguiente wiki se explica el modelo y funcionamiento de la solución planteada para el ejercicio call center
